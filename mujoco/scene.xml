@@ -1,0 +1,25 @@
+<mujoco model="drawing_scene">
+
+    <include file="robot.xml"/>
+
+    <worldbody>
+
+        <geom name="table"
+              type="plane"
+              pos="0 0 0"
+              size="1 1 0.01"
+              rgba="0.85 0.85 0.85 1"/>
+
+        <geom name="paper"
+              type="box"
+              pos="0.26 0 0.0005"
+              size="0.105 0.1485 0.0005"
+              rgba="1 1 1 1"/>
+
+        <camera name="top_view"
+                pos="0.26 0 0.8"
+                quat="1 0 0 0"/>
+
+    </worldbody>
+
+</mujoco>

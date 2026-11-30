@@ -10,10 +10,13 @@
               size="1 1 0.01"
               rgba="0.85 0.85 0.85 1"/>
 
+        <!-- The table at Z=0 provides contact. Raise the visual sheet slightly to avoid z-fighting. -->
         <geom name="paper"
               type="box"
-              pos="0.26 0 0.0005"
-              size="0.105 0.1485 0.0005"
+              pos="0.26 0 0"
+              size="0.105 0.1485 0.00005"
+              contype="0"
+              conaffinity="0"
               rgba="1 1 1 1"/>
 
         <camera name="top_view"

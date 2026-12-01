@@ -33,16 +33,4 @@ docker compose exec gazebo bash /opt/so101-run/gazebo.sh \
 
 Для запуска без графики задайте `GAZEBO_HEADLESS=true` перед `docker compose up -d`. Для остановки выполните `docker compose down`.
 
-## Запуск на Ubuntu 24.04
-
-При установленном ROS 2 Jazzy и настроенном `rosdep` выполните из корня ветки:
-
-```sh
-source /opt/ros/jazzy/setup.bash
-rosdep install --from-paths src --ignore-src --rosdistro jazzy -r -y
-colcon build --packages-select scara_topload_description
-source install/setup.bash
-ros2 launch scara_topload_description gazebo.launch.py
-```
-
-Команды управления и параметры модели описаны в [README пакета](src/scara_topload_description/README.md).
+Параметры модели описаны в [README пакета](src/scara_topload_description/README.md).

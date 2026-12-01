@@ -4,13 +4,6 @@ import csv
 from math import acos, atan2, ceil, cos, hypot, pi, sin, sqrt
 from pathlib import Path
 
-parser = argparse.ArgumentParser()
-parser.add_argument("--square-mm", type=float, default=40)
-args = parser.parse_args()
-side = args.square_mm / 1000
-if not 0 < side <= 0.210:
-    parser.error("square must fit the sheet (0 < side <= 210 mm)")
-
 # Bottom of the spherical contact geom is 1 mm below its centre.
 def joints(x, y, z):
     low, high = 0, 0.383972
@@ -55,13 +48,25 @@ def draw(name, xy):
 def rectangle(w,h):
     return [(.26+w*i/2,h*j/2) for i,j in [(-1,-1),(1,-1),(1,1),(-1,1),(-1,-1)]]
 
-draw("square",rectangle(side,side))
-draw("outline",rectangle(.210,.297))
-draw("triangle",[(.24,-.02),(.28,-.02),(.26,.02),(.24,-.02)])
-points = []
-for j in range(7):
-    for i in (range(5) if j%2==0 else reversed(range(5))):
-        x,y = .155+.210*i/4, -.1485+.297*j/6
-        points.extend([(x,y,.005),(x,y,0.0),(x,y,.005)])
-write_path("grid",points)
+def main():
+    parser = argparse.ArgumentParser()
+    parser.add_argument("--square-mm", type=float, default=40)
+    args = parser.parse_args()
+    side = args.square_mm / 1000
+    if not 0 < side <= 0.210:
+        parser.error("square must fit the sheet (0 < side <= 210 mm)")
+
+    draw("square", rectangle(side, side))
+    draw("outline", rectangle(.210, .297))
+    draw("triangle", [(.24, -.02), (.28, -.02), (.26, .02), (.24, -.02)])
+    points = []
+    for j in range(7):
+        for i in (range(5) if j % 2 == 0 else reversed(range(5))):
+            x, y = .155 + .210 * i / 4, -.1485 + .297 * j / 6
+            points.extend([(x, y, .005), (x, y, 0.0), (x, y, .005)])
+    write_path("grid", points)
+
+
+if __name__ == "__main__":
+    main()
 

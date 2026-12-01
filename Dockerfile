@@ -1,0 +1,10 @@
+FROM ros:jazzy-ros-base-noble
+
+RUN apt-get update && apt-get install -y --no-install-recommends \
+    ros-jazzy-ament-cmake ros-jazzy-ros-gz ros-jazzy-robot-state-publisher \
+    xvfb x11vnc x11-utils openbox novnc websockify libgl1-mesa-dri libglx-mesa0 \
+    && rm -rf /var/lib/apt/lists/* \
+    && useradd --create-home --uid 10001 gazebo
+
+ENV HOME=/home/gazebo
+USER gazebo

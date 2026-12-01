@@ -1,0 +1,17 @@
+name: so101-gazebo
+
+services:
+  gazebo:
+    image: ${SO101_GAZEBO_IMAGE:-shad-ros2-l04:2026.1}
+    pull_policy: never
+    init: true
+    entrypoint: ["/bin/bash", "/opt/so101-run/gazebo.sh"]
+    environment:
+      DISPLAY: ":99"
+      GAZEBO_HEADLESS: ${GAZEBO_HEADLESS:-false}
+      QT_X11_NO_MITSHM: "1"
+    ports:
+      - "127.0.0.1:${SO101_GAZEBO_PORT:-6091}:6080"
+    volumes:
+      - ./docker:/opt/so101-run:ro
+      - ./src:/workspace/src:ro

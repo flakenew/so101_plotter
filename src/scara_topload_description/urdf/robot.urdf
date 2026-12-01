@@ -1,0 +1,254 @@
+<?xml version='1.0' encoding='utf-8'?>
+<robot name="scara_topload">
+  <!--CAD home is q=0. Lengths in metres and angles in radians.-->
+  <material name="dark">
+    <color rgba=".18 .21 .26 1" />
+  </material>
+  <material name="blue">
+    <color rgba=".19 .39 .68 1" />
+  </material>
+  <material name="metal">
+    <color rgba=".48 .52 .57 1" />
+  </material>
+  <material name="orange">
+    <color rgba=".94 .48 .17 1" />
+  </material>
+  <material name="ink">
+    <color rgba=".14 .16 .18 1" />
+  </material>
+  <material name="light">
+    <color rgba=".76 .8 .83 1" />
+  </material>
+  <link name="world" />
+  <link name="base_link">
+    <visual name="stock_base">
+      <geometry>
+        <mesh filename="package://scara_topload_description/meshes/stock_base.stl" />
+      </geometry>
+      <material name="dark" />
+    </visual>
+    <collision name="stock_base_collision">
+      <geometry>
+        <mesh filename="package://scara_topload_description/meshes/stock_base_collision.stl" />
+      </geometry>
+    </collision>
+    <visual name="j1_servo">
+      <geometry>
+        <mesh filename="package://scara_topload_description/meshes/j1_servo.stl" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+    <collision name="j1_servo_collision">
+      <geometry>
+        <mesh filename="package://scara_topload_description/meshes/j1_servo_collision.stl" />
+      </geometry>
+    </collision>
+    <visual name="j1_idler">
+      <geometry>
+        <mesh filename="package://scara_topload_description/meshes/j1_idler.stl" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+    <inertial>
+      <origin xyz="-0.0218669330191 4.97977434115e-05 0.033469726039" rpy="0 0 0" />
+      <mass value="0.126989030064" />
+      <inertia ixx="0.000102536176858" ixy="3.45344920351e-08" ixz="-2.73377204888e-06" iyy="0.000105858238988" iyz="7.31415179208e-08" izz="0.000102646340221" />
+    </inertial>
+  </link>
+  <link name="shoulder_link">
+    <visual name="shoulder_print">
+      <geometry>
+        <mesh filename="package://scara_topload_description/meshes/shoulder_print.stl" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <collision name="shoulder_print_collision">
+      <geometry>
+        <mesh filename="package://scara_topload_description/meshes/shoulder_print_collision.stl" />
+      </geometry>
+    </collision>
+    <visual name="j1_horn">
+      <geometry>
+        <mesh filename="package://scara_topload_description/meshes/j1_horn.stl" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+    <visual name="j2_servo">
+      <geometry>
+        <mesh filename="package://scara_topload_description/meshes/j2_servo.stl" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+    <collision name="j2_servo_collision">
+      <geometry>
+        <mesh filename="package://scara_topload_description/meshes/j2_servo_collision.stl" />
+      </geometry>
+    </collision>
+    <visual name="j2_idler">
+      <geometry>
+        <mesh filename="package://scara_topload_description/meshes/j2_idler.stl" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+    <inertial>
+      <origin xyz="0.167861883731 2.01661355361e-05 0.0302103411002" rpy="0 0 0" />
+      <mass value="0.104949247483" />
+      <inertia ixx="2.56232303123e-05" ixy="-2.71522689824e-08" ixz="-5.42651089413e-05" iyy="0.000529267575641" iyz="-1.42932829744e-08" izz="0.0005191128669" />
+    </inertial>
+  </link>
+  <link name="forearm_link">
+    <visual name="forearm_print">
+      <geometry>
+        <mesh filename="package://scara_topload_description/meshes/forearm_print.stl" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <collision name="forearm_print_collision">
+      <geometry>
+        <mesh filename="package://scara_topload_description/meshes/forearm_print_collision.stl" />
+      </geometry>
+    </collision>
+    <visual name="j2_horn">
+      <geometry>
+        <mesh filename="package://scara_topload_description/meshes/j2_horn.stl" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+    <visual name="wrist_mount">
+      <geometry>
+        <mesh filename="package://scara_topload_description/meshes/wrist_mount.stl" />
+      </geometry>
+      <material name="dark" />
+    </visual>
+    <collision name="wrist_mount_collision">
+      <geometry>
+        <mesh filename="package://scara_topload_description/meshes/wrist_mount_collision.stl" />
+      </geometry>
+    </collision>
+    <visual name="j3_servo">
+      <geometry>
+        <mesh filename="package://scara_topload_description/meshes/j3_servo.stl" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+    <collision name="j3_servo_collision">
+      <geometry>
+        <mesh filename="package://scara_topload_description/meshes/j3_servo_collision.stl" />
+      </geometry>
+    </collision>
+    <inertial>
+      <origin xyz="0.169656543719 -0.0151597524584 -0.0185407834959" rpy="0 0 0" />
+      <mass value="0.133410756927" />
+      <inertia ixx="0.000140199079547" ixy="7.19488080984e-05" ixz="0.000151152518769" iyy="0.000624922414534" iyz="-4.50178972023e-05" izz="0.000557735430617" />
+    </inertial>
+  </link>
+  <link name="pen_holder_link">
+    <visual name="top_load_holder">
+      <geometry>
+        <mesh filename="package://scara_topload_description/meshes/top_load_holder.stl" />
+      </geometry>
+      <material name="orange" />
+    </visual>
+    <collision name="top_load_holder_collision">
+      <geometry>
+        <mesh filename="package://scara_topload_description/meshes/top_load_holder_collision.stl" />
+      </geometry>
+    </collision>
+    <visual name="j3_horn">
+      <geometry>
+        <mesh filename="package://scara_topload_description/meshes/j3_horn.stl" />
+      </geometry>
+      <material name="metal" />
+    </visual>
+    <visual name="marker">
+      <geometry>
+        <mesh filename="package://scara_topload_description/meshes/marker.stl" />
+      </geometry>
+      <material name="ink" />
+    </visual>
+    <inertial>
+      <origin xyz="0.0244647151283 0.00847440567923 -0.0152929275659" rpy="0 0 0" />
+      <mass value="0.0230888629958" />
+      <inertia ixx="1.52582098935e-05" ixy="-7.66806832708e-07" ixz="2.04373853935e-06" iyy="1.89169604344e-05" iyz="4.60030890281e-07" izz="4.78212896649e-06" />
+    </inertial>
+    <collision name="marker_barrel">
+      <origin xyz="0.031 0.01 -0.0175" rpy="0 0 0" />
+      <geometry>
+        <cylinder radius=".007" length=".099" />
+      </geometry>
+    </collision>
+    <collision name="marker_contact">
+      <origin xyz="0.031 0.01 -0.075" rpy="0 0 0" />
+      <geometry>
+        <sphere radius=".001" />
+      </geometry>
+    </collision>
+  </link>
+  <link name="marker_tip" />
+  <joint name="world_mount" type="fixed">
+    <parent link="world" />
+    <child link="base_link" />
+    <origin xyz="0 0 0" rpy="0 0 0" />
+  </joint>
+  <joint name="shoulder_pan" type="revolute">
+    <parent link="base_link" />
+    <child link="shoulder_link" />
+    <origin xyz="0 0 0.0646495223252" rpy="0 0 -1.10572225074" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.30283211701" upper="1.31516176098" effort="1" velocity="2" />
+    <dynamics damping="0.08" friction="0" />
+  </joint>
+  <joint name="elbow_pan" type="revolute">
+    <parent link="shoulder_link" />
+    <child link="forearm_link" />
+    <origin xyz="0.224 0 0.052" rpy="0 0 2.00369445596" />
+    <axis xyz="0 0 1" />
+    <limit lower="-1.53245555792" upper="0.771379054708" effort="1" velocity="2" />
+    <dynamics damping="0.06" friction="0" />
+  </joint>
+  <joint name="pen_lift" type="revolute">
+    <parent link="forearm_link" />
+    <child link="pen_holder_link" />
+    <origin xyz="0.225 -0.01 -0.0406495223253" rpy="0 0 0" />
+    <axis xyz="0 -1 0" />
+    <limit lower="0" upper="0.383972435439" effort="0.7" velocity="1.25" />
+    <dynamics damping="0.05" friction="0" />
+  </joint>
+  <joint name="pen_tcp" type="fixed">
+    <parent link="pen_holder_link" />
+    <child link="marker_tip" />
+    <origin xyz="0.031 0.01 -0.076" rpy="0 0 0" />
+  </joint>
+  <gazebo reference="world_mount">
+    <preserveFixedJoint>true</preserveFixedJoint>
+  </gazebo>
+  <gazebo>
+    <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
+      <joint_name>shoulder_pan</joint_name>
+      <initial_position>0</initial_position>
+      <use_velocity_commands>true</use_velocity_commands>
+      <cmd_max>2</cmd_max>
+      <topic>/model/scara_topload/joint/shoulder_pan/0/cmd_pos</topic>
+    </plugin>
+    <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
+      <joint_name>elbow_pan</joint_name>
+      <initial_position>0</initial_position>
+      <use_velocity_commands>true</use_velocity_commands>
+      <cmd_max>2</cmd_max>
+      <topic>/model/scara_topload/joint/elbow_pan/0/cmd_pos</topic>
+    </plugin>
+    <plugin filename="gz-sim-joint-position-controller-system" name="gz::sim::systems::JointPositionController">
+      <joint_name>pen_lift</joint_name>
+      <initial_position>0</initial_position>
+      <use_velocity_commands>true</use_velocity_commands>
+      <cmd_max>1.25</cmd_max>
+      <topic>/model/scara_topload/joint/pen_lift/0/cmd_pos</topic>
+    </plugin>
+    <plugin filename="gz-sim-joint-state-publisher-system" name="gz::sim::systems::JointStatePublisher">
+      <topic>/model/scara_topload/joint_state</topic>
+      <joint_name>shoulder_pan</joint_name>
+      <joint_name>elbow_pan</joint_name>
+      <joint_name>pen_lift</joint_name>
+    </plugin>
+  </gazebo>
+</robot>

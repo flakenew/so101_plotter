@@ -1,0 +1,31 @@
+{
+  "simulator": "MuJoCo 4.0.1",
+  "meshes_loaded": 22,
+  "movable_joints": [
+    "shoulder_pan",
+    "elbow_pan",
+    "pen_lift"
+  ],
+  "home_tcp_mm": [
+    260.0000000006699,
+    -6.319597622983508e-11,
+    -9.998946115530316e-11
+  ],
+  "contours": {
+    "a4": {
+      "points": 1015,
+      "max_error_mm": 7.642399692649651e-10
+    },
+    "margin": {
+      "points": 1415,
+      "max_error_mm": 7.875137708069078e-10
+    }
+  },
+  "wrist_samples": 45,
+  "max_wrist_error_mm": 7.13961983085951e-10,
+  "raised_tcp_mm": [
+    276.33574171527675,
+    20.500108718346233,
+    17.146831448717446
+  ]
+}

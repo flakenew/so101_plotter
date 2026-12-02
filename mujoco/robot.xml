@@ -1,0 +1,66 @@
+<mujoco model="scara_topload">
+  <compiler angle="radian"/>
+  <option integrator="implicitfast" cone="elliptic"/>
+
+  <default>
+    <geom contype="3" conaffinity="3"/>
+  </default>
+
+  <asset>
+    <mesh name="stock_base_collision" content_type="model/stl" file="assets/stock_base_collision.stl"/>
+    <mesh name="j1_servo_collision" content_type="model/stl" file="assets/j1_servo_collision.stl"/>
+    <mesh name="shoulder_print_collision" content_type="model/stl" file="assets/shoulder_print_collision.stl"/>
+    <mesh name="j2_servo_collision" content_type="model/stl" file="assets/j2_servo_collision.stl"/>
+    <mesh name="forearm_print_collision" content_type="model/stl" file="assets/forearm_print_collision.stl"/>
+    <mesh name="wrist_mount_collision" content_type="model/stl" file="assets/wrist_mount_collision.stl"/>
+    <mesh name="j3_servo_collision" content_type="model/stl" file="assets/j3_servo_collision.stl"/>
+    <mesh name="top_load_holder_collision" content_type="model/stl" file="assets/top_load_holder_collision.stl"/>
+  </asset>
+
+  <worldbody>
+    <!-- The two convex hulls overlap around J1 where the STEP solids have clearance. -->
+    <geom name="stock_base_collision" quat="1 0 0 0" type="mesh" rgba="0.18 0.21 0.26 1"
+          mesh="stock_base_collision" contype="2" conaffinity="2"/>
+    <geom name="j1_servo_collision" pos="0 0 0" quat="1 0 0 0" type="mesh" rgba="0.48 0.52 0.57 1" mesh="j1_servo_collision"/>
+    <body name="shoulder_link" pos="0 0 0.0646495" quat="0.851026 0 0 -0.525124">
+      <inertial pos="0.167862 2.01661e-05 0.0302103" quat="0.526998 0.471581 0.472861 0.52563" mass="0.104949" diaginertia="0.000529268 0.000525009 1.97266e-05"/>
+      <joint name="shoulder_pan" range="-1.30283 1.31516" actuatorfrcrange="-1 1" damping="0.08"/>
+      <geom name="shoulder_print_collision" pos="0 0 0" quat="1 0 0 0" type="mesh" rgba="0.19 0.39 0.68 1"
+            mesh="shoulder_print_collision" contype="1" conaffinity="1"/>
+      <geom name="j2_servo_collision" pos="0 0 0" quat="1 0 0 0" type="mesh" rgba="0.48 0.52 0.57 1" mesh="j2_servo_collision"/>
+      <body name="forearm_link" pos="0.224 0 0.052" quat="0.538747 0 0 0.842468">
+        <inertial pos="0.169657 -0.0151598 -0.0185408" quat="0.528656 0.462436 0.664316 0.255655" mass="0.133411" diaginertia="0.000647546 0.000596514 7.87973e-05"/>
+        <joint name="elbow_pan" range="-1.53246 0.771379" actuatorfrcrange="-1 1" damping="0.06"/>
+        <geom name="forearm_print_collision" pos="0 0 0" quat="1 0 0 0" type="mesh" rgba="0.19 0.39 0.68 1" mesh="forearm_print_collision"/>
+        <geom name="wrist_mount_collision" pos="0 0 0" quat="1 0 0 0" type="mesh" rgba="0.18 0.21 0.26 1" mesh="wrist_mount_collision"/>
+        <geom name="j3_servo_collision" pos="0 0 0" quat="1 0 0 0" type="mesh" rgba="0.48 0.52 0.57 1" mesh="j3_servo_collision"/>
+        <body name="pen_holder_link" pos="0.225 -0.01 -0.0406495">
+          <inertial pos="0.0244647 0.00847441 -0.0152929" quat="0.631513 -0.0596321 -0.0755358 0.769369" mass="0.0230889" diaginertia="1.90713e-05 1.55127e-05 4.37322e-06"/>
+          <joint name="pen_lift" range="0 0.383972" actuatorfrcrange="-0.7 0.7" damping="0.05" axis="0 -1 0"/>
+          <geom name="top_load_holder_collision" quat="1 0 0 0" type="mesh" rgba="0.94 0.48 0.17 1" mesh="top_load_holder_collision"/>
+          <geom name="marker_barrel" size="0.007 0.0495" pos="0.031 0.01 -0.0175" type="cylinder" rgba="0.14 0.16 0.18 1"/>
+          <!-- The soft contact begins within 0.18 mm of the drawing surface. -->
+          <geom name="marker_contact" type="sphere" size="0.001" pos="0.031 0.01 -0.075"
+                rgba="0.14 0.16 0.18 1" priority="1" friction="0.2 0.005 0.0001" margin="0.00018"/>
+          <site name="pen_tcp" pos="0.031 0.01 -0.076" size="0.001" rgba="0 0 0 0"/>
+        </body>
+      </body>
+    </body>
+  </worldbody>
+  <actuator>
+    <position name="shoulder_motor"
+              joint="shoulder_pan"
+              kp="120"
+              ctrlrange="-1.30283 1.31516"/>
+
+    <position name="elbow_motor"
+              joint="elbow_pan"
+              kp="80"
+              ctrlrange="-1.53246 0.771379"/>
+
+    <position name="pen_motor"
+              joint="pen_lift"
+              kp="10"
+              ctrlrange="0 0.383972"/>
+  </actuator>
+</mujoco>

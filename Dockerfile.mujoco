@@ -1,6 +1,7 @@
 FROM ubuntu:24.04
 
-RUN apt-get update && DEBIAN_FRONTEND=noninteractive apt-get install -y --no-install-recommends \
+RUN apt-get -o Acquire::Retries=4 update \
+    && DEBIAN_FRONTEND=noninteractive apt-get -o Acquire::Retries=4 install -y --no-install-recommends \
     ca-certificates python3-venv libglfw3 libgl1 libgl1-mesa-dri libglx-mesa0 \
     tigervnc-standalone-server x11-utils xfonts-base xfwm4 novnc websockify \
     && rm -rf /var/lib/apt/lists/* \

@@ -25,8 +25,8 @@ def marker_offset(diameter):
     return 0.0  # All bores share the same centerline.
 
 
-def ik(x, y, diameter=REFERENCE_DIAMETER):
-    length = L2
+def ik(x, y, diameter=REFERENCE_DIAMETER, *, lift=0.0):
+    length = L2 + tip_local(lift, diameter)[0]
     elbow = math.acos((x*x + y*y - L1*L1 - length*length) / (2*L1*length))
     shoulder = math.atan2(y, x) - math.atan2(length*math.sin(elbow), L1 + length*math.cos(elbow))
     return shoulder, elbow

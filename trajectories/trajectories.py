@@ -50,7 +50,7 @@ def rectangle(w,h):
 
 def main():
     parser = argparse.ArgumentParser()
-    parser.add_argument("--square-mm", type=float, default=40)
+    parser.add_argument("--square-mm", type=float, default=30)
     args = parser.parse_args()
     side = args.square_mm / 1000
     if not 0 < side <= 0.210:
@@ -59,6 +59,16 @@ def main():
     draw("square", rectangle(side, side))
     draw("outline", rectangle(.210, .297))
     draw("triangle", [(.24, -.02), (.28, -.02), (.26, .02), (.24, -.02)])
+    line = [(.19, -.06), (.33, -.06)]
+    circle = [
+        (.26 + .04 * cos(2 * pi * i / 100), .035 + .04 * sin(2 * pi * i / 100))
+        for i in range(101)
+    ]
+    points = []
+    for stroke in (line, circle):
+        points.extend([(*stroke[0], .005), *[(x, y, 0.0) for x, y in stroke], (*stroke[-1], .005)])
+    write_path("primitives", points)
+
     points = []
     for j in range(7):
         for i in (range(5) if j % 2 == 0 else reversed(range(5))):

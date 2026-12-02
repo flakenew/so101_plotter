@@ -47,6 +47,7 @@ COMPONENTS={
         ('SO-101 J1 / drive','j1_horn','metal',.002,False),
         ('STS3215 J2','j2_servo','metal',SERVO_MASS,True),
         ('SO-101 J2 / passive','j2_idler','metal',.0015,False),
+        ('02b |','shoulder_spacer','blue',None,True),
     ),
     'forearm_link':(
         ('03 |','forearm_print','blue',None,True),

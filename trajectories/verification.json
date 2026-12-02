@@ -6,23 +6,23 @@
     "outline": {
       "samples": 3221,
       "duration_s": 64.4,
-      "max_error_mm": 0.737856,
-      "max_pen_down_error_mm": 0.443579,
-      "rms_pen_down_error_mm": 0.290869,
+      "max_error_mm": 0.740658,
+      "max_pen_down_error_mm": 0.458865,
+      "rms_pen_down_error_mm": 0.300525,
       "pen_down_samples": 3189,
       "pen_down_marker_contact_samples": 3189,
-      "pen_down_samples_outside_paper": 2477,
-      "max_pen_down_outside_paper_mm": 0.104414,
+      "pen_down_samples_outside_paper": 2624,
+      "max_pen_down_outside_paper_mm": 0.114031,
       "commands_outside_joint_or_actuator_limits": 0,
       "simulated_joint_limit_excess_deg": {
         "shoulder_pan": 0.0,
         "elbow_pan": 0.0,
-        "pen_lift": 0.004406
+        "pen_lift": 0.002385
       },
       "peak_simulated_joint_velocity_rad_s": {
-        "shoulder_pan": 0.371302,
-        "elbow_pan": 0.214068,
-        "pen_lift": 2.012397
+        "shoulder_pan": 0.36973,
+        "elbow_pan": 0.211773,
+        "pen_lift": 1.998906
       },
       "contacts": [
         {
@@ -39,13 +39,13 @@
     "grid": {
       "samples": 6677,
       "duration_s": 133.52,
-      "max_error_mm": 0.787515,
-      "max_pen_down_error_mm": 0.492508,
-      "rms_pen_down_error_mm": 0.415084,
+      "max_error_mm": 0.78959,
+      "max_pen_down_error_mm": 0.49822,
+      "rms_pen_down_error_mm": 0.416995,
       "pen_down_samples": 35,
       "pen_down_marker_contact_samples": 35,
       "pen_down_samples_outside_paper": 11,
-      "max_pen_down_outside_paper_mm": 0.444572,
+      "max_pen_down_outside_paper_mm": 0.442007,
       "commands_outside_joint_or_actuator_limits": 0,
       "simulated_joint_limit_excess_deg": {
         "shoulder_pan": 0.0,
@@ -53,9 +53,9 @@
         "pen_lift": 0.0
       },
       "peak_simulated_joint_velocity_rad_s": {
-        "shoulder_pan": 0.508312,
-        "elbow_pan": 0.650246,
-        "pen_lift": 2.068717
+        "shoulder_pan": 0.505083,
+        "elbow_pan": 0.636449,
+        "pen_lift": 2.057726
       },
       "contacts": [
         {
@@ -65,7 +65,7 @@
           ],
           "permitted": true,
           "first_time_s": 0.292,
-          "steps": 1438
+          "steps": 1442
         }
       ],
       "grid": {
@@ -79,11 +79,11 @@
               0.0
             ],
             "measured_mm": [
-              155.363322,
-              -148.354845,
-              0.127008
+              155.365151,
+              -148.359222,
+              0.128985
             ],
-            "error_mm": 0.411344,
+            "error_mm": 0.412057,
             "marker_table_contact": true,
             "on_paper": true,
             "reached": true
@@ -95,11 +95,11 @@
               0.0
             ],
             "measured_mm": [
-              207.85885,
-              -148.29052,
-              0.127191
+              207.861401,
+              -148.286774,
+              0.129323
             ],
-            "error_mm": 0.434549,
+            "error_mm": 0.43909,
             "marker_table_contact": true,
             "on_paper": true,
             "reached": true
@@ -111,11 +111,11 @@
               0.0
             ],
             "measured_mm": [
-              260.365082,
-              -148.242823,
-              0.126388
+              260.366271,
+              -148.250331,
+              0.128248
             ],
-            "error_mm": 0.464111,
+            "error_mm": 0.46145,
             "marker_table_contact": true,
             "on_paper": true,
             "reached": true
@@ -127,11 +127,11 @@
               0.0
             ],
             "measured_mm": [
-              312.861474,
-              -148.251924,
-              0.127193
+              312.863191,
+              -148.25305,
+              0.129411
             ],
-            "error_mm": 0.45649,
+            "error_mm": 0.457864,
             "marker_table_contact": true,
             "on_paper": true,
             "reached": true
@@ -143,11 +143,11 @@
               0.0
             ],
             "measured_mm": [
-              365.095432,
-              -148.398103,
-              0.035112
+              365.097311,
+              -148.386264,
+              0.034961
             ],
-            "error_mm": 0.143956,
+            "error_mm": 0.153713,
             "marker_table_contact": true,
             "on_paper": false,
             "reached": true
@@ -159,11 +159,11 @@
               0.0
             ],
             "measured_mm": [
-              365.076992,
-              -98.864155,
-              0.033383
+              365.077208,
+              -98.85807,
+              0.033229
             ],
-            "error_mm": 0.159674,
+            "error_mm": 0.164953,
             "marker_table_contact": true,
             "on_paper": false,
             "reached": true
@@ -175,11 +175,11 @@
               0.0
             ],
             "measured_mm": [
-              312.816972,
-              -98.702449,
-              0.126346
+              312.818553,
+              -98.708854,
+              0.128372
             ],
-            "error_mm": 0.452737,
+            "error_mm": 0.450246,
             "marker_table_contact": true,
             "on_paper": true,
             "reached": true
@@ -191,11 +191,11 @@
               0.0
             ],
             "measured_mm": [
-              260.306677,
-              -98.683376,
-              0.127095
+              260.309303,
+              -98.683565,
+              0.129012
             ],
-            "error_mm": 0.458754,
+            "error_mm": 0.460916,
             "marker_table_contact": true,
             "on_paper": true,
             "reached": true
@@ -207,11 +207,11 @@
               0.0
             ],
             "measured_mm": [
-              207.806718,
-              -98.751064,
-              0.126729
+              207.808805,
+              -98.751893,
+              0.128851
             ],
-            "error_mm": 0.414856,
+            "error_mm": 0.416557,
             "marker_table_contact": true,
             "on_paper": true,
             "reached": true
@@ -223,11 +223,11 @@
               0.0
             ],
             "measured_mm": [
-              155.30977,
-              -98.784988,
-              0.128389
+              155.313739,
+              -98.784601,
+              0.13039
             ],
-            "error_mm": 0.398336,
+            "error_mm": 0.402282,
             "marker_table_contact": true,
             "on_paper": true,
             "reached": true
@@ -239,11 +239,11 @@
               0.0
             ],
             "measured_mm": [
-              155.240218,
-              -49.229623,
-              0.128963
+              155.243065,
+              -49.226497,
+              0.131051
             ],
-            "error_mm": 0.38398,
+            "error_mm": 0.388663,
             "marker_table_contact": true,
             "on_paper": true,
             "reached": true
@@ -255,11 +255,11 @@
               0.0
             ],
             "measured_mm": [
-              207.739354,
-              -49.190887,
-              0.127072
+              207.743265,
+              -49.193808,
+              0.129039
             ],
-            "error_mm": 0.411082,
+            "error_mm": 0.411804,
             "marker_table_contact": true,
             "on_paper": true,
             "reached": true
@@ -271,11 +271,11 @@
               0.0
             ],
             "measured_mm": [
-              260.240058,
-              -49.146412,
-              0.127278
+              260.241374,
+              -49.142648,
+              0.129311
             ],
-            "error_mm": 0.445928,
+            "error_mm": 0.450204,
             "marker_table_contact": true,
             "on_paper": true,
             "reached": true
@@ -287,11 +287,11 @@
               0.0
             ],
             "measured_mm": [
-              312.76298,
-              -49.149511,
-              0.12613
+              312.766024,
+              -49.157625,
+              0.128047
             ],
-            "error_mm": 0.455971,
+            "error_mm": 0.45209,
             "marker_table_contact": true,
             "on_paper": true,
             "reached": true
@@ -303,11 +303,11 @@
               0.0
             ],
             "measured_mm": [
-              365.277239,
-              -49.11418,
-              0.129154
+              365.279349,
+              -49.109059,
+              0.131488
             ],
-            "error_mm": 0.49234,
+            "error_mm": 0.498157,
             "marker_table_contact": true,
             "on_paper": false,
             "reached": true
@@ -319,11 +319,11 @@
               0.0
             ],
             "measured_mm": [
-              365.22264,
-              0.410188,
-              0.128789
+              365.223755,
+              0.41591,
+              0.131138
             ],
-            "error_mm": 0.484159,
+            "error_mm": 0.490148,
             "marker_table_contact": true,
             "on_paper": false,
             "reached": true
@@ -335,11 +335,11 @@
               0.0
             ],
             "measured_mm": [
-              312.701391,
-              0.391684,
-              0.126138
+              312.705767,
+              0.384348,
+              0.128028
             ],
-            "error_mm": 0.458132,
+            "error_mm": 0.454372,
             "marker_table_contact": true,
             "on_paper": true,
             "reached": true
@@ -351,11 +351,11 @@
               0.0
             ],
             "measured_mm": [
-              260.169828,
-              0.385678,
-              0.127246
+              260.170098,
+              0.389905,
+              0.129325
             ],
-            "error_mm": 0.440205,
+            "error_mm": 0.444617,
             "marker_table_contact": true,
             "on_paper": true,
             "reached": true
@@ -367,11 +367,11 @@
               0.0
             ],
             "measured_mm": [
-              207.656822,
-              0.356636,
-              0.127321
+              207.661564,
+              0.355165,
+              0.129255
             ],
-            "error_mm": 0.409869,
+            "error_mm": 0.411038,
             "marker_table_contact": true,
             "on_paper": true,
             "reached": true
@@ -383,11 +383,11 @@
               0.0
             ],
             "measured_mm": [
-              155.14801,
-              0.324639,
-              0.129102
+              155.149916,
+              0.328353,
+              0.131199
             ],
-            "error_mm": 0.379427,
+            "error_mm": 0.384063,
             "marker_table_contact": true,
             "on_paper": true,
             "reached": true
@@ -399,11 +399,11 @@
               0.0
             ],
             "measured_mm": [
-              155.039072,
-              49.859544,
-              0.12897
+              155.039616,
+              49.863733,
+              0.13106
             ],
-            "error_mm": 0.383968,
+            "error_mm": 0.388649,
             "marker_table_contact": true,
             "on_paper": true,
             "reached": true
@@ -415,11 +415,11 @@
               0.0
             ],
             "measured_mm": [
-              207.573897,
-              49.883957,
-              0.127084
+              207.578626,
+              49.883187,
+              0.129051
             ],
-            "error_mm": 0.411138,
+            "error_mm": 0.411908,
             "marker_table_contact": true,
             "on_paper": true,
             "reached": true
@@ -431,11 +431,11 @@
               0.0
             ],
             "measured_mm": [
-              260.093564,
-              49.91683,
-              0.127262
+              260.093465,
+              49.92073,
+              0.129295
             ],
-            "error_mm": 0.445754,
+            "error_mm": 0.449963,
             "marker_table_contact": true,
             "on_paper": true,
             "reached": true
@@ -447,11 +447,11 @@
               0.0
             ],
             "measured_mm": [
-              312.641611,
-              49.91484,
-              0.126141
+              312.646956,
+              49.908187,
+              0.128059
             ],
-            "error_mm": 0.456133,
+            "error_mm": 0.45234,
             "marker_table_contact": true,
             "on_paper": true,
             "reached": true
@@ -463,11 +463,11 @@
               0.0
             ],
             "measured_mm": [
-              365.164437,
-              49.94592,
-              0.129153
+              365.165164,
+              49.951282,
+              0.131485
             ],
-            "error_mm": 0.492508,
+            "error_mm": 0.49822,
             "marker_table_contact": true,
             "on_paper": false,
             "reached": true
@@ -479,11 +479,11 @@
               0.0
             ],
             "measured_mm": [
-              364.997767,
-              99.156186,
-              0.033382
+              364.994875,
+              99.161551,
+              0.033229
             ],
-            "error_mm": 0.159729,
+            "error_mm": 0.165013,
             "marker_table_contact": true,
             "on_paper": true,
             "reached": true
@@ -495,11 +495,11 @@
               0.0
             ],
             "measured_mm": [
-              312.588519,
-              99.424852,
-              0.126317
+              312.593579,
+              99.42038,
+              0.128341
             ],
-            "error_mm": 0.451986,
+            "error_mm": 0.449386,
             "marker_table_contact": true,
             "on_paper": true,
             "reached": true
@@ -511,11 +511,11 @@
               0.0
             ],
             "measured_mm": [
-              260.017676,
-              99.441137,
-              0.127119
+              260.019751,
+              99.442784,
+              0.129032
             ],
-            "error_mm": 0.459427,
+            "error_mm": 0.461624,
             "marker_table_contact": true,
             "on_paper": true,
             "reached": true
@@ -527,11 +527,11 @@
               0.0
             ],
             "measured_mm": [
-              207.500129,
-              99.394606,
-              0.126706
+              207.502086,
+              99.395681,
+              0.128836
             ],
-            "error_mm": 0.414449,
+            "error_mm": 0.416133,
             "marker_table_contact": true,
             "on_paper": true,
             "reached": true
@@ -543,11 +543,11 @@
               0.0
             ],
             "measured_mm": [
-              154.934653,
-              99.371578,
-              0.128414
+              154.935992,
+              99.375369,
+              0.130415
             ],
-            "error_mm": 0.398535,
+            "error_mm": 0.402501,
             "marker_table_contact": true,
             "on_paper": false,
             "reached": true
@@ -559,11 +559,11 @@
               0.0
             ],
             "measured_mm": [
-              154.870915,
-              148.869172,
-              0.127001
+              154.8755,
+              148.870793,
+              0.128979
             ],
-            "error_mm": 0.411194,
+            "error_mm": 0.411854,
             "marker_table_contact": true,
             "on_paper": false,
             "reached": true
@@ -575,11 +575,11 @@
               0.0
             ],
             "measured_mm": [
-              207.417725,
-              148.907288,
-              0.127154
+              207.41534,
+              148.910754,
+              0.129277
             ],
-            "error_mm": 0.434536,
+            "error_mm": 0.438861,
             "marker_table_contact": true,
             "on_paper": false,
             "reached": true
@@ -591,11 +591,11 @@
               0.0
             ],
             "measured_mm": [
-              259.964431,
-              148.944572,
-              0.126404
+              259.971209,
+              148.942007,
+              0.128274
             ],
-            "error_mm": 0.463559,
+            "error_mm": 0.461143,
             "marker_table_contact": true,
             "on_paper": false,
             "reached": true
@@ -607,11 +607,11 @@
               0.0
             ],
             "measured_mm": [
-              312.534668,
-              148.938536,
-              0.127227
+              312.536714,
+              148.939093,
+              0.12944
             ],
-            "error_mm": 0.457932,
+            "error_mm": 0.459244,
             "marker_table_contact": true,
             "on_paper": false,
             "reached": true
@@ -623,11 +623,11 @@
               0.0
             ],
             "measured_mm": [
-              364.997232,
-              148.639536,
-              0.035119
+              364.990546,
+              148.648947,
+              0.034968
             ],
-            "error_mm": 0.143914,
+            "error_mm": 0.153288,
             "marker_table_contact": true,
             "on_paper": false,
             "reached": true
@@ -638,9 +638,9 @@
     "square": {
       "samples": 413,
       "duration_s": 8.24,
-      "max_error_mm": 0.746689,
-      "max_pen_down_error_mm": 0.473027,
-      "rms_pen_down_error_mm": 0.284222,
+      "max_error_mm": 0.748058,
+      "max_pen_down_error_mm": 0.490187,
+      "rms_pen_down_error_mm": 0.293426,
       "pen_down_samples": 381,
       "pen_down_marker_contact_samples": 381,
       "pen_down_samples_outside_paper": 0,
@@ -652,9 +652,9 @@
         "pen_lift": 0.0
       },
       "peak_simulated_joint_velocity_rad_s": {
-        "shoulder_pan": 0.334718,
-        "elbow_pan": 0.237668,
-        "pen_lift": 2.012029
+        "shoulder_pan": 0.33251,
+        "elbow_pan": 0.234884,
+        "pen_lift": 1.998594
       },
       "contacts": [
         {
@@ -671,9 +671,9 @@
     "triangle": {
       "samples": 441,
       "duration_s": 8.8,
-      "max_error_mm": 0.746128,
-      "max_pen_down_error_mm": 0.47446,
-      "rms_pen_down_error_mm": 0.29119,
+      "max_error_mm": 0.747877,
+      "max_pen_down_error_mm": 0.491394,
+      "rms_pen_down_error_mm": 0.30047,
       "pen_down_samples": 409,
       "pen_down_marker_contact_samples": 409,
       "pen_down_samples_outside_paper": 0,
@@ -685,9 +685,9 @@
         "pen_lift": 0.0
       },
       "peak_simulated_joint_velocity_rad_s": {
-        "shoulder_pan": 0.339616,
-        "elbow_pan": 0.234524,
-        "pen_lift": 2.011951
+        "shoulder_pan": 0.337511,
+        "elbow_pan": 0.23198,
+        "pen_lift": 1.998507
       },
       "contacts": [
         {
@@ -701,12 +701,45 @@
         }
       ]
     },
+    "primitives": {
+      "samples": 1618,
+      "duration_s": 32.34,
+      "max_error_mm": 0.786841,
+      "max_pen_down_error_mm": 0.499884,
+      "rms_pen_down_error_mm": 0.264899,
+      "pen_down_samples": 1242,
+      "pen_down_marker_contact_samples": 1242,
+      "pen_down_samples_outside_paper": 0,
+      "max_pen_down_outside_paper_mm": 0.0,
+      "commands_outside_joint_or_actuator_limits": 0,
+      "simulated_joint_limit_excess_deg": {
+        "shoulder_pan": 0.0,
+        "elbow_pan": 0.0,
+        "pen_lift": 0.004195
+      },
+      "peak_simulated_joint_velocity_rad_s": {
+        "shoulder_pan": 0.393145,
+        "elbow_pan": 0.370417,
+        "pen_lift": 2.013771
+      },
+      "contacts": [
+        {
+          "geoms": [
+            "table",
+            "marker_contact"
+          ],
+          "permitted": true,
+          "first_time_s": 0.292,
+          "steps": 12482
+        }
+      ]
+    },
     "outline-inset": {
       "samples": 3221,
       "duration_s": 64.4,
-      "max_error_mm": 0.737866,
-      "max_pen_down_error_mm": 0.441492,
-      "rms_pen_down_error_mm": 0.289051,
+      "max_error_mm": 0.740669,
+      "max_pen_down_error_mm": 0.456752,
+      "rms_pen_down_error_mm": 0.298672,
       "pen_down_samples": 3189,
       "pen_down_marker_contact_samples": 3189,
       "pen_down_samples_outside_paper": 0,
@@ -715,12 +748,12 @@
       "simulated_joint_limit_excess_deg": {
         "shoulder_pan": 0.0,
         "elbow_pan": 0.0,
-        "pen_lift": 0.004404
+        "pen_lift": 0.002385
       },
       "peak_simulated_joint_velocity_rad_s": {
-        "shoulder_pan": 0.371254,
-        "elbow_pan": 0.214073,
-        "pen_lift": 2.012397
+        "shoulder_pan": 0.369682,
+        "elbow_pan": 0.211774,
+        "pen_lift": 1.998906
       },
       "contacts": [
         {

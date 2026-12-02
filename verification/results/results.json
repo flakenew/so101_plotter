@@ -1,0 +1,616 @@
+{
+  "menagerie_xml_sha256": "982c02c027ec0c62d3459d0a6eb00dfb7dc13a451992e72ce99addc71f209805",
+  "mujoco": "4.0.1",
+  "max_offset_with_vertical_70_mm_tool_at_z0_mm": 23.872911447454555,
+  "exact_checks": {
+    "base_bounds_mm": [
+      -62.61624317264579,
+      -57.13861124013741,
+      -2.7683726437117473,
+      25.003609335726367,
+      53.85340821877317,
+      69.2367908336728
+    ],
+    "paper": {
+      "paper_at_x_20.000000_vs_base": {
+        "volume_mm3": 10.596222457086384,
+        "bounds_mm": [
+          19.999999999999986,
+          -36.6266838510071,
+          -0.10000000000000586,
+          25.003609335726367,
+          32.985395013993106,
+          6.7192622096519694e-15
+        ]
+      },
+      "paper_at_x_23.872911_vs_base": {
+        "volume_mm3": 1.4473611452200166,
+        "bounds_mm": [
+          23.872911447453543,
+          -34.26057922325499,
+          -0.10000000000001501,
+          25.003609335726367,
+          30.70083070360263,
+          2.0347396218763263e-14
+        ]
+      },
+      "paper_at_x_28.000000_vs_base": {
+        "volume_mm3": 0.0,
+        "bounds_mm": null
+      }
+    },
+    "posed_STEP": {
+      "(20, 0, 0) pan_bracket x forearm": {
+        "volume_mm3": 2869.6637290799617,
+        "bounds_mm": [
+          30.575048897535602,
+          -22.017424880636455,
+          69.39710222212754,
+          47.35317803973136,
+          21.09334012637121,
+          97.20188101976933
+        ]
+      },
+      "(20, 0, 0) shoulder_holder x marker_holder": {
+        "volume_mm3": 729.4489447667365,
+        "bounds_mm": [
+          14.546040373709497,
+          -27.18011789532257,
+          72.3394086788415,
+          31.574033489183954,
+          24.089832055378825,
+          82.00000009999994
+        ]
+      },
+      "(20, 25, 0) base_print x marker_insert": {
+        "volume_mm3": 550.9195655858359,
+        "bounds_mm": [
+          15.217914964159883,
+          19.99999989241616,
+          3.304042118291105e-14,
+          24.976434904460728,
+          30.00000009999998,
+          14.734153907848434
+        ]
+      },
+      "(20, 49.5, 0) shoulder_holder x wrist_motor_holder": {
+        "volume_mm3": 631.8573610273113,
+        "bounds_mm": [
+          -3.7211392698950045,
+          35.52265966067649,
+          91.86872209688894,
+          40.99304903953783,
+          53.310661992940766,
+          100.18719020526552
+        ]
+      },
+      "(28, 0, 0) pan_bracket x forearm": {
+        "volume_mm3": 2041.2729069417364,
+        "bounds_mm": [
+          35.057320437206876,
+          -22.07501228927388,
+          72.71875386092866,
+          48.264069266119904,
+          21.00289484828994,
+          99.46180620055812
+        ]
+      }
+    }
+  },
+  "50_120": {
+    "5x7": {
+      "samples": 35,
+      "kinematic_misses": 3,
+      "example_misses_mm": [
+        [
+          50.0,
+          0.0,
+          0
+        ],
+        [
+          260.0,
+          -148.5,
+          0
+        ],
+        [
+          260.0,
+          148.5,
+          0
+        ]
+      ],
+      "max_nominal_position_error_mm": 2.151295114535234e-13,
+      "hull_collision_samples": null,
+      "hull_pair_min_signed_distances_mm": null,
+      "hull_distance_threshold_mm": null,
+      "max_joint_change_between_samples_deg": 126.78533703032932
+    },
+    "1mm": {
+      "samples": 62878,
+      "kinematic_misses": 1218,
+      "example_misses_mm": [
+        [
+          50,
+          -29.5,
+          0
+        ],
+        [
+          50,
+          -28.5,
+          0
+        ],
+        [
+          50,
+          -27.5,
+          0
+        ],
+        [
+          50,
+          -26.5,
+          0
+        ],
+        [
+          50,
+          -25.5,
+          0
+        ],
+        [
+          50,
+          -24.5,
+          0
+        ],
+        [
+          50,
+          -23.5,
+          0
+        ],
+        [
+          50,
+          -22.5,
+          0
+        ],
+        [
+          50,
+          -21.5,
+          0
+        ],
+        [
+          50,
+          -20.5,
+          0
+        ]
+      ],
+      "max_nominal_position_error_mm": 2.997751014916369e-13,
+      "hull_collision_samples": null,
+      "hull_pair_min_signed_distances_mm": null,
+      "hull_distance_threshold_mm": null,
+      "max_joint_change_between_samples_deg": 142.43750494625567
+    }
+  },
+  "20_70": {
+    "5x7": {
+      "samples": 35,
+      "kinematic_misses": 0,
+      "example_misses_mm": [],
+      "max_nominal_position_error_mm": 1.2925632994176456e-13,
+      "hull_collision_samples": 3,
+      "hull_pair_min_signed_distances_mm": {
+        "pan_bracket / wrist_motor_holder": -18.153090826016022,
+        "pan_bracket / wrist_servo": -37.588300554264116,
+        "shoulder_holder / forearm": -19.622923158462964,
+        "shoulder_holder / wrist_motor_holder": -21.160882241239847,
+        "shoulder_holder / wrist_servo": -19.490001728128952,
+        "pan_bracket / marker_holder": -42.08672037726859,
+        "shoulder_holder / marker_holder": -9.554593902238965,
+        "base_print / marker_holder": -8.067607892317215,
+        "base_print / marker_insert": -9.742751442737745,
+        "base_support / marker_holder": -8.515392722881804,
+        "pan_servo / marker_holder": -4.504323375437708,
+        "pan_bracket / forearm": -16.606467202621086,
+        "lift_servo / forearm": -11.683673250388098,
+        "lift_servo / wrist_motor_holder": -13.248825360044759,
+        "lift_servo / wrist_servo": -8.08499782294756,
+        "pan_bracket / marker_insert": -20.427610650911234,
+        "lift_servo / marker_holder": -0.35113904881567
+      },
+      "hull_distance_threshold_mm": -0.2,
+      "max_joint_change_between_samples_deg": 146.31354569858675
+    },
+    "1mm": {
+      "samples": 62878,
+      "kinematic_misses": 0,
+      "example_misses_mm": [],
+      "max_nominal_position_error_mm": 2.4390427443494945e-13,
+      "hull_collision_samples": 3696,
+      "hull_pair_min_signed_distances_mm": {
+        "shoulder_holder / wrist_servo": -20.60661482861611,
+        "pan_bracket / marker_holder": -42.0804715563995,
+        "pan_bracket / wrist_servo": -37.68304923339529,
+        "shoulder_holder / marker_holder": -9.755012551470458,
+        "shoulder_holder / wrist_motor_holder": -21.157815916080338,
+        "pan_bracket / wrist_motor_holder": -18.15002718081287,
+        "shoulder_holder / forearm": -19.619313124101495,
+        "pan_bracket / marker_insert": -21.95030703416919,
+        "pan_bracket / forearm": -16.602860134286484,
+        "lift_servo / wrist_motor_holder": -13.245743972346578,
+        "lift_servo / wrist_servo": -8.593941325427325,
+        "base_print / marker_holder": -9.704633313264129,
+        "base_print / marker_insert": -9.978314233929764,
+        "lift_servo / marker_holder": -0.555087876282693,
+        "lift_servo / forearm": -11.68001702727066,
+        "base_support / marker_holder": -9.900348690472777,
+        "pan_servo / marker_holder": -5.317623623049108
+      },
+      "hull_distance_threshold_mm": -0.2,
+      "max_joint_change_between_samples_deg": 164.28055218441523
+    }
+  },
+  "28_70": {
+    "5x7": {
+      "samples": 35,
+      "kinematic_misses": 2,
+      "example_misses_mm": [
+        [
+          238.0,
+          -148.5,
+          0
+        ],
+        [
+          238.0,
+          148.5,
+          0
+        ]
+      ],
+      "max_nominal_position_error_mm": 1.8225578209695215e-13,
+      "hull_collision_samples": 3,
+      "hull_pair_min_signed_distances_mm": {
+        "pan_bracket / wrist_servo": -31.981579814480465,
+        "shoulder_holder / wrist_motor_holder": -17.405940873627333,
+        "shoulder_holder / wrist_servo": -20.592305632074645,
+        "pan_bracket / marker_holder": -34.087070321907184,
+        "shoulder_holder / marker_holder": -9.617312716633528,
+        "base_print / marker_holder": -1.5590139840048607,
+        "base_print / marker_insert": -1.742483737538783,
+        "base_support / marker_holder": -0.49185008627404503,
+        "pan_bracket / forearm": -12.189847464958124,
+        "pan_bracket / wrist_motor_holder": -14.194524371375666,
+        "shoulder_holder / forearm": -15.202176555907146,
+        "lift_servo / forearm": -7.245322215199477,
+        "lift_servo / wrist_motor_holder": -9.502757929942799,
+        "lift_servo / wrist_servo": -8.44683117527548,
+        "pan_bracket / marker_insert": -21.67445325471619,
+        "lift_servo / marker_holder": -0.4304571281550762
+      },
+      "hull_distance_threshold_mm": -0.2,
+      "max_joint_change_between_samples_deg": 140.86765126601603
+    },
+    "1mm": {
+      "samples": 62878,
+      "kinematic_misses": 40,
+      "example_misses_mm": [
+        [
+          234,
+          -148.5,
+          0
+        ],
+        [
+          234,
+          148.5,
+          0
+        ],
+        [
+          235,
+          -148.5,
+          0
+        ],
+        [
+          235,
+          -147.5,
+          0
+        ],
+        [
+          235,
+          147.5,
+          0
+        ],
+        [
+          235,
+          148.5,
+          0
+        ],
+        [
+          236,
+          -148.5,
+          0
+        ],
+        [
+          236,
+          -147.5,
+          0
+        ],
+        [
+          236,
+          -146.5,
+          0
+        ],
+        [
+          236,
+          -145.5,
+          0
+        ]
+      ],
+      "max_nominal_position_error_mm": 2.4390427443494945e-13,
+      "hull_collision_samples": 2774,
+      "hull_pair_min_signed_distances_mm": {
+        "shoulder_holder / wrist_servo": -20.592147870430576,
+        "pan_bracket / marker_holder": -34.082606623306305,
+        "shoulder_holder / marker_holder": -9.755012551470458,
+        "pan_bracket / wrist_servo": -31.977545758420337,
+        "shoulder_holder / wrist_motor_holder": -17.40389756541158,
+        "pan_bracket / wrist_motor_holder": -14.192104269219199,
+        "shoulder_holder / forearm": -15.199795009263175,
+        "pan_bracket / marker_insert": -21.94244747339997,
+        "pan_bracket / forearm": -12.187467514924283,
+        "lift_servo / wrist_servo": -8.446361088240998,
+        "lift_servo / wrist_motor_holder": -9.50072333438788,
+        "base_print / marker_insert": -1.996473225275114,
+        "base_print / marker_holder": -2.7389719899640266,
+        "lift_servo / marker_holder": -0.555087876282693,
+        "lift_servo / forearm": -7.242960293890262,
+        "base_support / marker_holder": -1.5765864867006787
+      },
+      "hull_distance_threshold_mm": -0.2,
+      "max_joint_change_between_samples_deg": 158.27219604976628
+    }
+  },
+  "paths_20_70": {
+    "contour": {
+      "samples": 1015,
+      "kinematic_misses": 0,
+      "example_misses_mm": [],
+      "max_nominal_position_error_mm": 1.9244802665959691e-13,
+      "hull_collision_samples": 118,
+      "hull_pair_min_signed_distances_mm": {
+        "shoulder_holder / wrist_servo": -20.6065471374192,
+        "pan_bracket / marker_holder": -42.0804715563995,
+        "pan_bracket / wrist_servo": -37.675760222249046,
+        "shoulder_holder / marker_holder": -9.753963819553856,
+        "shoulder_holder / wrist_motor_holder": -21.157815916080338,
+        "pan_bracket / wrist_motor_holder": -18.15002718081287,
+        "shoulder_holder / forearm": -19.619313124101495,
+        "pan_bracket / marker_insert": -21.887052611701247,
+        "pan_bracket / forearm": -16.602860134286484,
+        "lift_servo / wrist_motor_holder": -13.245743972346578,
+        "lift_servo / wrist_servo": -8.593794644363202,
+        "base_print / marker_holder": -9.704633313264129,
+        "base_print / marker_insert": -9.978314233929764,
+        "lift_servo / marker_holder": -0.5512685943015752,
+        "lift_servo / forearm": -11.68001702727066,
+        "base_support / marker_holder": -9.900348690472777,
+        "pan_servo / marker_holder": -5.317623623049108
+      },
+      "hull_distance_threshold_mm": -0.2,
+      "max_joint_change_between_samples_deg": 2.864192368329293
+    },
+    "circle": {
+      "samples": 190,
+      "kinematic_misses": 0,
+      "example_misses_mm": [],
+      "max_nominal_position_error_mm": 2.0155930077673777e-13,
+      "hull_collision_samples": 0,
+      "hull_pair_min_signed_distances_mm": {},
+      "hull_distance_threshold_mm": -0.2,
+      "max_joint_change_between_samples_deg": 0.496629464955103
+    },
+    "line": {
+      "samples": 176,
+      "kinematic_misses": 0,
+      "example_misses_mm": [],
+      "max_nominal_position_error_mm": 1.7133802564142412e-13,
+      "hull_collision_samples": 0,
+      "hull_pair_min_signed_distances_mm": {},
+      "hull_distance_threshold_mm": -0.2,
+      "max_joint_change_between_samples_deg": 0.4886851587224092
+    }
+  },
+  "trial_tilt_50_70": {
+    "1mm": {
+      "samples": 62878,
+      "kinematic_misses": 0,
+      "example_misses_mm": [],
+      "max_nominal_position_error_mm": 2.6007035372568617e-13,
+      "hull_collision_samples": 0,
+      "hull_pair_min_signed_distances_mm": {},
+      "hull_distance_threshold_mm": 1.0,
+      "max_joint_change_between_samples_deg": 142.43750494625567
+    },
+    "contour": {
+      "samples": 1015,
+      "kinematic_misses": 0,
+      "example_misses_mm": [],
+      "max_nominal_position_error_mm": 2.054612216966793e-13,
+      "hull_collision_samples": 0,
+      "hull_pair_min_signed_distances_mm": {},
+      "hull_distance_threshold_mm": 1.0,
+      "max_joint_change_between_samples_deg": 1.1544140388382078
+    },
+    "marker_holder_vs_wrist_servo": {
+      "(50, 0, 0)": {
+        "complete_servo": {
+          "volume_mm3": 7.825844336496315,
+          "bounds_mm": [
+            72.37758214547969,
+            18.114561604799434,
+            53.377618222962916,
+            89.76508230006603,
+            20.701080460280796,
+            73.21676803488256
+          ]
+        },
+        "intersecting_servo_solids": [
+          {
+            "servo_solid_volume_mm3": 11127.945651008438,
+            "servo_solid_STEP_bounds_mm": [
+              109.46724420314065,
+              6.106916094067339,
+              59.666001998690085,
+              137.90706988130773,
+              20.412625861755604,
+              106.5423492500579
+            ],
+            "intersection": {
+              "volume_mm3": 0.17065318877164068,
+              "bounds_mm": [
+                74.158231942903,
+                18.120804053355194,
+                60.006591411583024,
+                83.75636999287461,
+                20.701080460280796,
+                73.21676803488256
+              ]
+            }
+          },
+          {
+            "servo_solid_volume_mm3": 566.0485140215903,
+            "servo_solid_STEP_bounds_mm": [
+              115.47025377480361,
+              16.423927152538628,
+              60.886238472238794,
+              134.6865270320347,
+              19.944714361199793,
+              80.09977205794691
+            ],
+            "intersection": {
+              "volume_mm3": 7.655196136339213,
+              "bounds_mm": [
+                72.37758214547969,
+                18.114561604799434,
+                53.377618222962916,
+                89.76508230006603,
+                20.225417853309366,
+                72.40122061284612
+              ]
+            }
+          }
+        ]
+      },
+      "(50, 148.5, 0)": {
+        "complete_servo": {
+          "volume_mm3": 22.859775098238718,
+          "bounds_mm": [
+            27.943864830368046,
+            143.32781152272017,
+            60.89376203564033,
+            35.537305213192965,
+            162.70983123166457,
+            80.1039970128751
+          ]
+        },
+        "intersecting_servo_solids": [
+          {
+            "servo_solid_volume_mm3": 11127.945651008438,
+            "servo_solid_STEP_bounds_mm": [
+              109.46724420314065,
+              6.106916094067339,
+              59.666001998690085,
+              137.90706988130773,
+              20.412625861755604,
+              106.5423492500579
+            ],
+            "intersection": {
+              "volume_mm3": 0.5173757373607315,
+              "bounds_mm": [
+                29.198857784015704,
+                143.32781152272017,
+                67.49882024513784,
+                31.447156001397126,
+                156.95154678775094,
+                76.70036989353648
+              ]
+            }
+          },
+          {
+            "servo_solid_volume_mm3": 566.0485140215903,
+            "servo_solid_STEP_bounds_mm": [
+              115.47025377480361,
+              16.423927152538628,
+              60.886238472238794,
+              134.6865270320347,
+              19.944714361199793,
+              80.09977205794691
+            ],
+            "intersection": {
+              "volume_mm3": 22.342390337690897,
+              "bounds_mm": [
+                27.943864830368046,
+                145.47549113582267,
+                60.89376203564033,
+                35.537305213192965,
+                162.70983123166457,
+                80.1039970128751
+              ]
+            }
+          }
+        ]
+      },
+      "(260, 148.5, 0)": {
+        "complete_servo": {
+          "volume_mm3": 39.68920035803927,
+          "bounds_mm": [
+            214.1971292469372,
+            143.0902287601097,
+            53.74123084299502,
+            231.50670218177666,
+            155.1239380433416,
+            72.15071374265501
+          ]
+        },
+        "intersecting_servo_solids": [
+          {
+            "servo_solid_volume_mm3": 11127.945651008438,
+            "servo_solid_STEP_bounds_mm": [
+              109.46724420314065,
+              6.106916094067339,
+              59.666001998690085,
+              137.90706988130773,
+              20.412625861755604,
+              106.5423492500579
+            ],
+            "intersection": {
+              "volume_mm3": 1.3085740392887315,
+              "bounds_mm": [
+                214.1971292469372,
+                143.0902287601097,
+                60.348891566566834,
+                225.4252563088672,
+                152.3701641962394,
+                65.99012205716714
+              ]
+            }
+          },
+          {
+            "servo_solid_volume_mm3": 566.0485140215903,
+            "servo_solid_STEP_bounds_mm": [
+              115.47025377480361,
+              16.423927152538628,
+              60.886238472238794,
+              134.6865270320347,
+              19.944714361199793,
+              80.09977205794691
+            ],
+            "intersection": {
+              "volume_mm3": 38.380626791315464,
+              "bounds_mm": [
+                215.00102835911628,
+                144.10495178956606,
+                53.74123084299502,
+                231.50670218177666,
+                155.1239380433416,
+                72.15071374265501
+              ]
+            }
+          }
+        ]
+      }
+    }
+  }
+}

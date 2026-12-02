@@ -1,0 +1,456 @@
+{
+  "solid_overlap_mm3_at_lift_deg_by_holder_diameter_mm": {
+    "8": {
+      "0": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "2": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "4": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "6": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "8": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "10": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "12": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "14": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "16": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "18": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "20": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "22": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      }
+    },
+    "10": {
+      "0": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "2": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "4": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "6": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "8": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "10": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "12": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "14": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "16": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "18": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "20": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "22": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      }
+    },
+    "12": {
+      "0": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "2": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "4": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "6": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "8": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "10": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "12": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "14": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "16": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "18": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "20": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "22": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      }
+    },
+    "14": {
+      "0": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "2": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "4": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "6": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "8": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "10": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "12": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "14": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "16": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "18": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "20": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "22": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      }
+    },
+    "16": {
+      "0": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "2": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "4": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "6": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "8": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "10": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "12": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "14": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "16": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "18": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "20": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "22": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      }
+    },
+    "18": {
+      "0": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "2": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "4": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "6": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "8": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "10": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "12": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "14": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "16": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "18": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "20": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "22": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      }
+    },
+    "20": {
+      "0": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "2": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "4": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "6": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "8": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "10": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "12": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "14": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "16": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "18": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "20": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "22": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      }
+    },
+    "22": {
+      "0": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "2": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "4": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "6": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "8": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "10": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "12": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "14": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "16": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "18": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "20": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "22": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      }
+    },
+    "24": {
+      "0": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "2": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "4": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "6": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "8": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "10": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "12": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "14": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "16": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "18": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "20": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      },
+      "22": {
+        "servo mount": 0.0,
+        "servo housing": 0.0
+      }
+    }
+  },
+  "servo_mount_vs_servo_housing_mm3": 0.0,
+  "shoulder_vs_spacer_mm3": 0.0
+}

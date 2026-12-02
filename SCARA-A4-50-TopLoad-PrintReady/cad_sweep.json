@@ -1,0 +1,18 @@
+{
+  "xy_poses_per_diameter": 1471,
+  "diameters_mm": [
+    8,
+    14,
+    24
+  ],
+  "swing_samples_per_xy_pose": 5,
+  "wrist_sweep_samples_per_diameter": 65,
+  "top_loading_samples_per_diameter": 61,
+  "tessellation_chord_deflection_mm": 0.08,
+  "unmeshed_faces_checked_as_padded_boxes": {
+    "STS3215 J1 / housing": 7,
+    "STS3215 J2 / housing": 7,
+    "STS3215 J3 / housing": 7
+  },
+  "mesh_contacts": []
+}

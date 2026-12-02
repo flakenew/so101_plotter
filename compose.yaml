@@ -1,8 +1,11 @@
-name: so101-gazebo
+name: so101-marker
 
 services:
   gazebo:
-    image: ${SO101_GAZEBO_IMAGE:-shad-ros2-l04:2026.1}
+    image: ${SO101_GAZEBO_IMAGE:-so101-marker-gazebo:jazzy}
+    build:
+      context: .
+      dockerfile: Dockerfile
     pull_policy: never
     init: true
     entrypoint: ["/bin/bash", "/opt/so101-run/gazebo.sh"]
@@ -14,4 +17,24 @@ services:
       - "127.0.0.1:${SO101_GAZEBO_PORT:-6091}:6080"
     volumes:
       - ./docker:/opt/so101-run:ro
-      - ./src:/workspace/src:ro
+      - ./src/scara_topload_description:/workspace/src/scara_topload_description:ro
+
+  mujoco:
+    image: ${SO101_MUJOCO_IMAGE:-so101-marker-mujoco:4.0.1}
+    build:
+      context: .
+      dockerfile: Dockerfile.mujoco
+    pull_policy: never
+    init: true
+    working_dir: /workspace/mujoco
+    entrypoint: ["/bin/bash", "/opt/so101-run/desktop.sh", "mujoco"]
+    command: ["/opt/lerobot-venv/bin/python", "-u", "main.py", "--trajectory", "${SO101_MUJOCO_TRAJECTORY:-outline-inset}"]
+    environment:
+      DISPLAY: ":99"
+      MUJOCO_GL: glx
+    ports:
+      - "127.0.0.1:${SO101_MUJOCO_PORT:-6092}:6080"
+    volumes:
+      - ./docker:/opt/so101-run:ro
+      - ./mujoco:/workspace/mujoco:ro
+      - ./trajectories:/workspace/trajectories:ro

@@ -16,7 +16,7 @@ case "${1:-start}" in
         if [ "${GAZEBO_HEADLESS:-false}" = true ]; then
             exec "${launch[@]}" headless:=true
         fi
-        exec /bin/bash /opt/so101-run/desktop.sh "${launch[@]}"
+        exec /bin/bash /opt/so101-run/desktop.sh gazebo "${launch[@]}"
         ;;
     *)
         source /tmp/so101-gazebo/install/setup.bash

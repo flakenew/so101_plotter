@@ -7,7 +7,7 @@ import numpy as np
 
 
 TRAJECTORIES = Path(__file__).resolve().parents[1] / "trajectories"
-TRAJECTORY_NAMES = ("outline", "grid", "square", "triangle")
+TRAJECTORY_NAMES = ("outline", "grid", "square", "triangle", "primitives")
 JOINTS = ("shoulder_pan", "elbow_pan", "pen_lift")
 MOTORS = ("shoulder_motor", "elbow_motor", "pen_motor")
 

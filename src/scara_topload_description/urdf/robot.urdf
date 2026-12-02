@@ -90,10 +90,21 @@
       </geometry>
       <material name="metal" />
     </visual>
+    <visual name="shoulder_spacer">
+      <geometry>
+        <mesh filename="package://scara_topload_description/meshes/shoulder_spacer.stl" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <collision name="shoulder_spacer_collision">
+      <geometry>
+        <mesh filename="package://scara_topload_description/meshes/shoulder_spacer_collision.stl" />
+      </geometry>
+    </collision>
     <inertial>
-      <origin xyz="0.167861883731 2.01661355361e-05 0.0302103411002" rpy="0 0 0" />
-      <mass value="0.104949247483" />
-      <inertia ixx="2.56232303123e-05" ixy="-2.71522689824e-08" ixz="-5.42651089413e-05" iyy="0.000529267575641" iyz="-1.42932829744e-08" izz="0.0005191128669" />
+      <origin xyz="0.167295486094 2.30374271062e-05 0.029544309249" rpy="0 0 0" />
+      <mass value="0.109038887115" />
+      <inertia ixx="2.75328716528e-05" ixy="-3.47495857814e-08" ixz="-5.50671108694e-05" iyy="0.000552627910654" iyz="-8.77058556301e-09" izz="0.00054184429208" />
     </inertial>
   </link>
   <link name="forearm_link">
@@ -137,9 +148,9 @@
       </geometry>
     </collision>
     <inertial>
-      <origin xyz="0.169656543719 -0.0151597524584 -0.0185407834959" rpy="0 0 0" />
-      <mass value="0.133410756927" />
-      <inertia ixx="0.000140199079547" ixy="7.19488080984e-05" ixz="0.000151152518769" iyy="0.000624922414534" iyz="-4.50178972023e-05" izz="0.000557735430617" />
+      <origin xyz="0.169736298759 -0.0150800691393 -0.0185264030631" rpy="0 0 0" />
+      <mass value="0.133837172882" />
+      <inertia ixx="0.000140489538901" ixy="7.1682699435e-05" ixz="0.000151112366656" iyy="0.000625229146464" iyz="-4.50658777408e-05" izz="0.000558283814507" />
     </inertial>
   </link>
   <link name="pen_holder_link">
@@ -167,9 +178,9 @@
       <material name="ink" />
     </visual>
     <inertial>
-      <origin xyz="0.0244647151283 0.00847440567923 -0.0152929275659" rpy="0 0 0" />
-      <mass value="0.0230888629958" />
-      <inertia ixx="1.52582098935e-05" ixy="-7.66806832708e-07" ixz="2.04373853935e-06" iyy="1.89169604344e-05" iyz="4.60030890281e-07" izz="4.78212896649e-06" />
+      <origin xyz="0.0229944427727 0.00836198542394 -0.0153611984132" rpy="0 0 0" />
+      <mass value="0.0248506673821" />
+      <inertia ixx="1.54264510046e-05" ixy="-8.0549572877e-07" ixz="2.20868304298e-06" iyy="2.02593403298e-05" iyz="4.31444241022e-07" izz="6.01825789402e-06" />
     </inertial>
     <collision name="marker_barrel">
       <origin xyz="0.031 0.01 -0.0175" rpy="0 0 0" />

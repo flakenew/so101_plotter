@@ -23,29 +23,29 @@
   <link name="base_link">
     <visual name="stock_base">
       <geometry>
-        <mesh filename="assets/stock_base.stl" />
+        <mesh filename="package://scara_topload_description/meshes/stock_base.stl" />
       </geometry>
       <material name="dark" />
     </visual>
     <collision name="stock_base_collision">
       <geometry>
-        <mesh filename="assets/stock_base_collision.stl" />
+        <mesh filename="package://scara_topload_description/meshes/stock_base_collision.stl" />
       </geometry>
     </collision>
     <visual name="j1_servo">
       <geometry>
-        <mesh filename="assets/j1_servo.stl" />
+        <mesh filename="package://scara_topload_description/meshes/j1_servo.stl" />
       </geometry>
       <material name="metal" />
     </visual>
     <collision name="j1_servo_collision">
       <geometry>
-        <mesh filename="assets/j1_servo_collision.stl" />
+        <mesh filename="package://scara_topload_description/meshes/j1_servo_collision.stl" />
       </geometry>
     </collision>
     <visual name="j1_idler">
       <geometry>
-        <mesh filename="assets/j1_idler.stl" />
+        <mesh filename="package://scara_topload_description/meshes/j1_idler.stl" />
       </geometry>
       <material name="metal" />
     </visual>
@@ -58,118 +58,129 @@
   <link name="shoulder_link">
     <visual name="shoulder_print">
       <geometry>
-        <mesh filename="assets/shoulder_print.stl" />
+        <mesh filename="package://scara_topload_description/meshes/shoulder_print.stl" />
       </geometry>
       <material name="blue" />
     </visual>
     <collision name="shoulder_print_collision">
       <geometry>
-        <mesh filename="assets/shoulder_print_collision.stl" />
+        <mesh filename="package://scara_topload_description/meshes/shoulder_print_collision.stl" />
       </geometry>
     </collision>
     <visual name="j1_horn">
       <geometry>
-        <mesh filename="assets/j1_horn.stl" />
+        <mesh filename="package://scara_topload_description/meshes/j1_horn.stl" />
       </geometry>
       <material name="metal" />
     </visual>
     <visual name="j2_servo">
       <geometry>
-        <mesh filename="assets/j2_servo.stl" />
+        <mesh filename="package://scara_topload_description/meshes/j2_servo.stl" />
       </geometry>
       <material name="metal" />
     </visual>
     <collision name="j2_servo_collision">
       <geometry>
-        <mesh filename="assets/j2_servo_collision.stl" />
+        <mesh filename="package://scara_topload_description/meshes/j2_servo_collision.stl" />
       </geometry>
     </collision>
     <visual name="j2_idler">
       <geometry>
-        <mesh filename="assets/j2_idler.stl" />
+        <mesh filename="package://scara_topload_description/meshes/j2_idler.stl" />
       </geometry>
       <material name="metal" />
     </visual>
+    <visual name="shoulder_spacer">
+      <geometry>
+        <mesh filename="package://scara_topload_description/meshes/shoulder_spacer.stl" />
+      </geometry>
+      <material name="blue" />
+    </visual>
+    <collision name="shoulder_spacer_collision">
+      <geometry>
+        <mesh filename="package://scara_topload_description/meshes/shoulder_spacer_collision.stl" />
+      </geometry>
+    </collision>
     <inertial>
-      <origin xyz="0.167861883731 2.01661355361e-05 0.0302103411002" rpy="0 0 0" />
-      <mass value="0.104949247483" />
-      <inertia ixx="2.56232303123e-05" ixy="-2.71522689824e-08" ixz="-5.42651089413e-05" iyy="0.000529267575641" iyz="-1.42932829744e-08" izz="0.0005191128669" />
+      <origin xyz="0.167295486094 2.30374271062e-05 0.029544309249" rpy="0 0 0" />
+      <mass value="0.109038887115" />
+      <inertia ixx="2.75328716528e-05" ixy="-3.47495857814e-08" ixz="-5.50671108694e-05" iyy="0.000552627910654" iyz="-8.77058556301e-09" izz="0.00054184429208" />
     </inertial>
   </link>
   <link name="forearm_link">
     <visual name="forearm_print">
       <geometry>
-        <mesh filename="assets/forearm_print.stl" />
+        <mesh filename="package://scara_topload_description/meshes/forearm_print.stl" />
       </geometry>
       <material name="blue" />
     </visual>
     <collision name="forearm_print_collision">
       <geometry>
-        <mesh filename="assets/forearm_print_collision.stl" />
+        <mesh filename="package://scara_topload_description/meshes/forearm_print_collision.stl" />
       </geometry>
     </collision>
     <visual name="j2_horn">
       <geometry>
-        <mesh filename="assets/j2_horn.stl" />
+        <mesh filename="package://scara_topload_description/meshes/j2_horn.stl" />
       </geometry>
       <material name="metal" />
     </visual>
     <visual name="wrist_mount">
       <geometry>
-        <mesh filename="assets/wrist_mount.stl" />
+        <mesh filename="package://scara_topload_description/meshes/wrist_mount.stl" />
       </geometry>
       <material name="dark" />
     </visual>
     <collision name="wrist_mount_collision">
       <geometry>
-        <mesh filename="assets/wrist_mount_collision.stl" />
+        <mesh filename="package://scara_topload_description/meshes/wrist_mount_collision.stl" />
       </geometry>
     </collision>
     <visual name="j3_servo">
       <geometry>
-        <mesh filename="assets/j3_servo.stl" />
+        <mesh filename="package://scara_topload_description/meshes/j3_servo.stl" />
       </geometry>
       <material name="metal" />
     </visual>
     <collision name="j3_servo_collision">
       <geometry>
-        <mesh filename="assets/j3_servo_collision.stl" />
+        <mesh filename="package://scara_topload_description/meshes/j3_servo_collision.stl" />
       </geometry>
     </collision>
     <inertial>
-      <origin xyz="0.169656543719 -0.0151597524584 -0.0185407834959" rpy="0 0 0" />
-      <mass value="0.133410756927" />
-      <inertia ixx="0.000140199079547" ixy="7.19488080984e-05" ixz="0.000151152518769" iyy="0.000624922414534" iyz="-4.50178972023e-05" izz="0.000557735430617" />
+      <origin xyz="0.169736298759 -0.0150800691393 -0.0185264030631" rpy="0 0 0" />
+      <mass value="0.133837172882" />
+      <inertia ixx="0.000140489538901" ixy="7.1682699435e-05" ixz="0.000151112366656" iyy="0.000625229146464" iyz="-4.50658777408e-05" izz="0.000558283814507" />
     </inertial>
   </link>
   <link name="pen_holder_link">
     <visual name="top_load_holder">
       <geometry>
-        <mesh filename="assets/top_load_holder.stl" />
+        <mesh filename="package://scara_topload_description/meshes/top_load_holder.stl" />
       </geometry>
       <material name="orange" />
     </visual>
     <collision name="top_load_holder_collision">
       <geometry>
-        <mesh filename="assets/top_load_holder_collision.stl" />
+        <mesh filename="package://scara_topload_description/meshes/top_load_holder_collision.stl" />
       </geometry>
     </collision>
     <visual name="j3_horn">
       <geometry>
-        <mesh filename="assets/j3_horn.stl" />
+        <mesh filename="package://scara_topload_description/meshes/j3_horn.stl" />
       </geometry>
       <material name="metal" />
     </visual>
     <visual name="marker">
       <geometry>
-        <mesh filename="assets/marker.stl" />
+        <mesh filename="package://scara_topload_description/meshes/marker.stl" />
       </geometry>
       <material name="ink" />
     </visual>
     <inertial>
-      <origin xyz="0.0244647151283 0.00847440567923 -0.0152929275659" rpy="0 0 0" />
-      <mass value="0.0230888629958" />
-      <inertia ixx="1.52582098935e-05" ixy="-7.66806832708e-07" ixz="2.04373853935e-06" iyy="1.89169604344e-05" iyz="4.60030890281e-07" izz="4.78212896649e-06" />
+      <origin xyz="0.0229944427727 0.00836198542394 -0.0153611984132" rpy="0 0 0" />
+      <mass value="0.0248506673821" />
+      <inertia ixx="1.54264510046e-05" ixy="-8.0549572877e-07" ixz="2.20868304298e-06" iyy="2.02593403298e-05" iyz="4.31444241022e-07" izz="6.01825789402e-06" />
     </inertial>
     <collision name="marker_barrel">
       <origin xyz="0.031 0.01 -0.0175" rpy="0 0 0" />

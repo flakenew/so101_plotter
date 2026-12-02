@@ -35,7 +35,7 @@ class PlotDemo(Node):
         raise RuntimeError('Gazebo joint feedback or command bridge is unavailable')
 
     def send(self,xy,lift=0):
-        q1,q2=k.ik(*xy)
+        q1,q2=k.ik(*xy,lift=lift)
         values=(q1-self.home[0],q2-self.home[1],lift)
         for output,value in zip(self.outputs,values):
             output.publish(Float64(data=float(value)))

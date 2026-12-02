@@ -1,5 +1,5 @@
 {
-  "source": "SCARA-A4-50-TopLoad.step",
+  "source": "SCARA-A4-50-TopLoad-PrintReady.step",
   "cad_home_offsets_rad": [
     -1.10572225074181,
     2.003694455963346
@@ -13,9 +13,9 @@
   "j2_height_m": 0.11664952232525001,
   "masses_kg": {
     "base_link": 0.1269890300641406,
-    "shoulder_link": 0.10494924748349724,
-    "forearm_link": 0.13341075692695134,
-    "pen_holder_link": 0.023088862995827783
+    "shoulder_link": 0.10903888711527643,
+    "forearm_link": 0.13383717288186964,
+    "pen_holder_link": 0.024850667382148736
   },
   "limits_and_velocity": {
     "shoulder_pan": [

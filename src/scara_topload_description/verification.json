@@ -1,6 +1,6 @@
 {
   "simulator": "MuJoCo 4.0.1",
-  "meshes_loaded": 22,
+  "meshes_loaded": 24,
   "movable_joints": [
     "shoulder_pan",
     "elbow_pan",

@@ -15,6 +15,7 @@
     <mesh name="wrist_mount_collision" content_type="model/stl" file="assets/wrist_mount_collision.stl"/>
     <mesh name="j3_servo_collision" content_type="model/stl" file="assets/j3_servo_collision.stl"/>
     <mesh name="top_load_holder_collision" content_type="model/stl" file="assets/top_load_holder_collision.stl"/>
+    <mesh name="shoulder_spacer_collision" content_type="model/stl" file="assets/shoulder_spacer_collision.stl"/>
   </asset>
 
   <worldbody>
@@ -23,19 +24,24 @@
           mesh="stock_base_collision" contype="2" conaffinity="2"/>
     <geom name="j1_servo_collision" pos="0 0 0" quat="1 0 0 0" type="mesh" rgba="0.48 0.52 0.57 1" mesh="j1_servo_collision"/>
     <body name="shoulder_link" pos="0 0 0.0646495" quat="0.851026 0 0 -0.525124">
-      <inertial pos="0.167862 2.01661e-05 0.0302103" quat="0.526998 0.471581 0.472861 0.52563" mass="0.104949" diaginertia="0.000529268 0.000525009 1.97266e-05"/>
+      <inertial pos="0.167295486094 2.30374271062e-05 0.029544309249" mass="0.109038887115"
+                fullinertia="2.75328716528e-05 0.000552627910654 0.00054184429208 -3.47495857814e-08 -5.50671108694e-05 -8.77058556301e-09"/>
       <joint name="shoulder_pan" range="-1.30283 1.31516" actuatorfrcrange="-1 1" damping="0.08"/>
       <geom name="shoulder_print_collision" pos="0 0 0" quat="1 0 0 0" type="mesh" rgba="0.19 0.39 0.68 1"
             mesh="shoulder_print_collision" contype="1" conaffinity="1"/>
+      <geom name="shoulder_spacer_collision" type="mesh" mesh="shoulder_spacer_collision"
+            rgba="0.19 0.39 0.68 1" contype="1" conaffinity="1"/>
       <geom name="j2_servo_collision" pos="0 0 0" quat="1 0 0 0" type="mesh" rgba="0.48 0.52 0.57 1" mesh="j2_servo_collision"/>
       <body name="forearm_link" pos="0.224 0 0.052" quat="0.538747 0 0 0.842468">
-        <inertial pos="0.169657 -0.0151598 -0.0185408" quat="0.528656 0.462436 0.664316 0.255655" mass="0.133411" diaginertia="0.000647546 0.000596514 7.87973e-05"/>
+        <inertial pos="0.169736298759 -0.0150800691393 -0.0185264030631" mass="0.133837172882"
+                  fullinertia="0.000140489538901 0.000625229146464 0.000558283814507 7.1682699435e-05 0.000151112366656 -4.50658777408e-05"/>
         <joint name="elbow_pan" range="-1.53246 0.771379" actuatorfrcrange="-1 1" damping="0.06"/>
         <geom name="forearm_print_collision" pos="0 0 0" quat="1 0 0 0" type="mesh" rgba="0.19 0.39 0.68 1" mesh="forearm_print_collision"/>
         <geom name="wrist_mount_collision" pos="0 0 0" quat="1 0 0 0" type="mesh" rgba="0.18 0.21 0.26 1" mesh="wrist_mount_collision"/>
         <geom name="j3_servo_collision" pos="0 0 0" quat="1 0 0 0" type="mesh" rgba="0.48 0.52 0.57 1" mesh="j3_servo_collision"/>
         <body name="pen_holder_link" pos="0.225 -0.01 -0.0406495">
-          <inertial pos="0.0244647 0.00847441 -0.0152929" quat="0.631513 -0.0596321 -0.0755358 0.769369" mass="0.0230889" diaginertia="1.90713e-05 1.55127e-05 4.37322e-06"/>
+          <inertial pos="0.0229944427727 0.00836198542394 -0.0153611984132" mass="0.0248506673821"
+                    fullinertia="1.54264510046e-05 2.02593403298e-05 6.01825789402e-06 -8.0549572877e-07 2.20868304298e-06 4.31444241022e-07"/>
           <joint name="pen_lift" range="0 0.383972" actuatorfrcrange="-0.7 0.7" damping="0.05" axis="0 -1 0"/>
           <geom name="top_load_holder_collision" quat="1 0 0 0" type="mesh" rgba="0.94 0.48 0.17 1" mesh="top_load_holder_collision"/>
           <geom name="marker_barrel" size="0.007 0.0495" pos="0.031 0.01 -0.0175" type="cylinder" rgba="0.14 0.16 0.18 1"/>

@@ -1,0 +1,11 @@
+{
+  "autodeskProduct": "Fusion360",
+  "type": "script",
+  "id": "scara-a4-topload-print-ready",
+  "author": "SO101 Marker",
+  "description": {"": "Build the print-optimized SCARA TopLoad assembly."},
+  "version": "1.0.0",
+  "runOnStartup": false,
+  "supportedOS": "windows|mac",
+  "editEnabled": true
+}

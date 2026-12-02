@@ -2,10 +2,7 @@ name: so101-marker
 
 services:
   gazebo:
-    image: ${SO101_GAZEBO_IMAGE:-so101-marker-gazebo:jazzy}
-    build:
-      context: .
-      dockerfile: Dockerfile
+    image: ${SO101_GAZEBO_IMAGE:-shad-ros2-l04:2026.1}
     pull_policy: never
     init: true
     entrypoint: ["/bin/bash", "/opt/so101-run/gazebo.sh"]
@@ -20,10 +17,7 @@ services:
       - ./src/scara_topload_description:/workspace/src/scara_topload_description:ro
 
   mujoco:
-    image: ${SO101_MUJOCO_IMAGE:-so101-marker-mujoco:4.0.1}
-    build:
-      context: .
-      dockerfile: Dockerfile.mujoco
+    image: ${SO101_MUJOCO_IMAGE:-so101-desktop:latest}
     pull_policy: never
     init: true
     working_dir: /workspace/mujoco

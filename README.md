@@ -8,13 +8,13 @@ SCARA TopLoad на основании SO-101 рисует маркером Ø14 
 
 ## Запуск в Docker
 
-Из корня репозитория соберите образы и запустите оба симулятора.
+Из корня репозитория запустите оба симулятора.
 
 ```sh
-docker compose up -d --build
+docker compose up -d
 ```
 
-При следующих запусках достаточно `docker compose up -d`. При старте Gazebo `colcon` собирает пакет робота. Модели и скрипты подключаются из репозитория.
+Для запуска используются установленные учебные образы `shad-ros2-l04:2026.1` и `so101-desktop:latest`. При старте Gazebo `colcon` собирает пакет робота. Модели и скрипты подключаются из репозитория.
 
 | Симулятор | Окно в браузере | Что откроется |
 | --- | --- | --- |
@@ -67,8 +67,12 @@ python mujoco/verify_trajectories.py
 docker compose down
 ```
 
-Учебные образы можно использовать без сборки.
+### Сборка образов
+
+Если учебных образов нет, соберите свои из Dockerfile. Потребуется доступ к реестру Docker и репозиториям пакетов Ubuntu, ROS и PyPI.
 
 ```sh
-SO101_GAZEBO_IMAGE=shad-ros2-l04:2026.1 SO101_MUJOCO_IMAGE=so101-desktop:latest docker compose up -d
+docker build -t so101-marker-gazebo:jazzy .
+docker build -t so101-marker-mujoco:4.0.1 -f Dockerfile.mujoco .
+SO101_GAZEBO_IMAGE=so101-marker-gazebo:jazzy SO101_MUJOCO_IMAGE=so101-marker-mujoco:4.0.1 docker compose up -d
 ```
